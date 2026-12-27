@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Personal content: never commit these
+seed.json
+seed.*.json
+!seed.example.json
+my-2027-backup*.json

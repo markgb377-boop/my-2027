@@ -1,0 +1,23 @@
+{
+  "app": "my-2027",
+  "version": 1,
+  "data": {
+    "goals": [
+      { "id": "health", "title": "Feel stronger", "icon": "🌿", "kind": "weight", "summary": "Move most days." },
+      { "id": "learn", "title": "Learn pottery", "icon": "🏺", "kind": "course", "summary": "An hour or two a week." },
+      { "id": "money", "title": "Clear the decks", "icon": "🪙", "kind": "debt" },
+      { "id": "garden", "title": "Plan the garden", "icon": "🌻", "paused": true, "resumeHint": "2027-05-01",
+        "lists": [{ "id": "garden-list", "title": "Garden checklist", "tickable": true, "items": [{ "id": "g1", "text": "Measure the beds" }] }] }
+    ],
+    "habits": [
+      { "id": "stretch", "goalId": "health", "title": "Ten-minute stretch", "target": 7, "essential": true },
+      { "id": "swim", "goalId": "health", "title": "Swim", "target": 2 }
+    ],
+    "course": [
+      { "id": "p1", "start": "2027-01-04", "tasks": [{ "id": "p1a", "text": "Watch a throwing demo", "essential": true }, { "id": "p1b", "text": "Buy clay" }] },
+      { "id": "p2", "start": "2027-01-11", "tasks": [{ "id": "p2a", "text": "Make a pinch pot" }] }
+    ],
+    "dates": [{ "id": "d1", "label": "Pottery fair", "start": "2027-04-10", "end": "2027-04-11" }],
+    "lightWeeks": [{ "start": "2027-02-15", "end": "2027-02-21" }]
+  }
+}
